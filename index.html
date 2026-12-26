@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Owlet: a console home screen for your PC games</title>
+  <meta name="description" content="Owlet is a free, couch-first games launcher for Windows. All your games on one console-style screen, with playtime tracked automatically, even for games you start somewhere else.">
+  <meta name="theme-color" content="#0b0a14">
+  <link rel="icon" href="img/owl.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Owlet: a console home screen for your PC games">
+  <meta property="og:description" content="A free, couch-first games launcher for Windows that tracks your playtime by itself. Try the live demo in your browser.">
+  <meta property="og:url" content="https://harryarrouida.github.io/owlet/">
+  <meta property="og:image" content="https://harryarrouida.github.io/owlet/img/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="owl" viewBox="91 86 330 330">
+      <path fill="url(#owl-feathers)" d="M140 170 L168 110 Q176 98 190 112 L222 146 Q256 136 290 146 L322 112 Q336 98 344 110 L372 170 Q400 230 392 300 Q380 404 256 412 Q132 404 120 300 Q112 230 140 170Z"/>
+      <path fill="#fff" fill-opacity=".14" d="M178 330 Q256 372 334 330 Q330 390 256 396 Q182 390 178 330Z"/>
+      <circle cx="204" cy="246" r="52" fill="#fff"/><circle cx="308" cy="246" r="52" fill="#fff"/>
+      <circle cx="216" cy="236" r="24" fill="#16122a"/><circle cx="320" cy="236" r="24" fill="#16122a"/>
+      <circle cx="224" cy="228" r="8" fill="#fff"/><circle cx="328" cy="228" r="8" fill="#fff"/>
+      <path d="M244 296 L268 296 L256 318Z" fill="#ffcf6b" stroke="#ffcf6b" stroke-width="6" stroke-linejoin="round"/>
+    </symbol>
+    <defs><linearGradient id="owl-feathers" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9adff"/><stop offset="1" stop-color="#6d5ae6"/></linearGradient></defs>
+  </svg>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Owlet home"><svg class="brand-owl"><use href="#owl"/></svg><span>Owlet</span></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#demo">Live demo</a>
+      <a href="#download">Download</a>
+    </nav>
+    <a class="btn btn-small btn-raised" href="#download">Download</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span>Free for Windows 10 and 11</p>
+        <h1>A console home screen for your PC games.</h1>
+        <p class="lede">Owlet puts every game you own on one couch-friendly screen and tracks your playtime by itself, even for games you start from Steam, Epic or anywhere else.</p>
+        <div class="cta">
+          <a class="btn btn-primary js-download" href="https://github.com/harryarrouida/owlet/releases/latest">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+            Download for Windows
+          </a>
+          <a class="btn btn-raised" href="#demo">Try it in your browser</a>
+        </div>
+        <p class="cta-meta js-release">Latest release on GitHub</p>
+      </div>
+      <figure class="screen hero-screen" aria-label="Owlet's home screen">
+        <div class="slides">
+          <img src="img/home-spd.webp" alt="Owlet's home screen with Shattered Pixel Dungeon selected, its art filling the background" width="1920" height="1080" fetchpriority="high">
+          <img src="img/home-veloren.webp" alt="Owlet's home screen with Veloren selected" width="1920" height="1080" loading="lazy">
+          <img src="img/home-wesnoth.webp" alt="Owlet's home screen with Battle for Wesnoth selected" width="1920" height="1080" loading="lazy">
+        </div>
+      </figure>
+    </section>
+
+    <section class="strip" aria-label="At a glance">
+      <div><strong>Automatic</strong><span>playtime tracking</span></div>
+      <div><strong>Controller</strong><span>keyboard and mouse</span></div>
+      <div><strong>Local</strong><span>your data stays on your PC</span></div>
+      <div><strong>3 MB</strong><span>installer, updates itself</span></div>
+    </section>
+
+    <section id="features" class="features">
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="kicker kicker-beak">Playtime</p>
+          <h2>Playtime that counts itself.</h2>
+          <p>A small tracker lives in the tray and notices when any game in your library is running, however you started it. No need to launch through Owlet.</p>
+          <ul class="ticks">
+            <li>Launchers that hand off to the game still count.</li>
+            <li>Time pauses while the game is minimised, or after a few minutes with no input.</li>
+            <li>Sessions under a minute are ignored. Every limit is yours to change.</li>
+          </ul>
+        </div>
+        <figure class="screen"><img src="img/playing.webp" alt="The playing screen: Veloren's session timer at 34:06, with today's time, total time and session count" width="1920" height="1080" loading="lazy"></figure>
+      </article>
+
+      <article class="feature flip">
+        <div class="feature-copy">
+          <p class="kicker">Couch first</p>
+          <h2>Made for the sofa.</h2>
+          <p>Pick up a controller and go. The D-pad moves, ✕ plays, ○ goes back and △ opens a game's options. Everything is big enough to read from across the room.</p>
+          <ul class="ticks">
+            <li>PlayStation glyphs, or Xbox ones when an Xbox pad is plugged in.</li>
+            <li>An on-screen keyboard for search, and a stick pointer that snaps to buttons.</li>
+            <li>Sleep, restart or shut down the PC without getting up.</li>
+          </ul>
+        </div>
+        <figure class="screen"><img src="img/power.webp" alt="The power menu over the library: hide launcher, quit, sleep, restart and shut down" width="1920" height="1080" loading="lazy"></figure>
+      </article>
+
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="kicker">Stats</p>
+          <h2>See where your time goes.</h2>
+          <p>Your profile adds it all up: total play time, sessions, day streaks, a year of activity at a glance, the time of day you usually play and the games you play most.</p>
+          <ul class="ticks">
+            <li>A full session history for every game.</li>
+            <li>Export every session to a spreadsheet whenever you like.</li>
+          </ul>
+        </div>
+        <figure class="screen"><img src="img/profile.webp" alt="The profile page: games, play time, sessions, day streak, a year heatmap, time of day and most played" width="1920" height="1080" loading="lazy"></figure>
+      </article>
+
+      <article class="feature flip">
+        <div class="feature-copy">
+          <p class="kicker">Library</p>
+          <h2>Looks good without the busywork.</h2>
+          <p>Add a game by picking its .exe, or let Owlet scan your drives for installed games. It fetches posters, backgrounds, logos, descriptions and HowLongToBeat times for you, and you can choose different art at any time.</p>
+          <ul class="ticks">
+            <li>Home shows what you're playing. The Library has the rest, on shelves.</li>
+            <li>Art from SteamGridDB and info from the Steam store. No Steam account needed.</li>
+          </ul>
+        </div>
+        <figure class="screen"><img src="img/artwork.webp" alt="Game options for Battle for Wesnoth: picking the backdrop shown behind the game" width="1920" height="1080" loading="lazy"></figure>
+      </article>
+    </section>
+
+    <section class="themes" aria-labelledby="themes-title">
+      <div class="section-head">
+        <p class="kicker">Themes</p>
+        <h2 id="themes-title">Pick a colour for the room.</h2>
+        <p>Midnight, Ocean, Ember, Forest and Mono. The accent follows you everywhere, the game art does the rest.</p>
+      </div>
+      <div class="theme-row">
+        <figure class="theme-shot"><div class="screen"><img src="img/theme-ocean.webp" alt="Owlet in the Ocean theme" width="1920" height="1080" loading="lazy"></div><figcaption><i style="--c:#2fa8ff"></i>Ocean</figcaption></figure>
+        <figure class="theme-shot"><div class="screen"><img src="img/theme-ember.webp" alt="Owlet in the Ember theme" width="1920" height="1080" loading="lazy"></div><figcaption><i style="--c:#ff7a3d"></i>Ember</figcaption></figure>
+        <figure class="theme-shot"><div class="screen"><img src="img/theme-forest.webp" alt="Owlet in the Forest theme" width="1920" height="1080" loading="lazy"></div><figcaption><i style="--c:#34d399"></i>Forest</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="extras" aria-labelledby="extras-title">
+      <div class="section-head">
+        <p class="kicker">And the little things</p>
+        <h2 id="extras-title">Quietly handled.</h2>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>Save backups</h3><p>With Ludusavi, Owlet backs up a game's saves when you close it, and restores them in two presses.</p></div>
+        <div class="card"><h3>Lives in the tray</h3><p>Starts with Windows if you like, and closing the window keeps tracking in the background.</p></div>
+        <div class="card"><h3>Your data, on your PC</h3><p>Plain JSON files in your AppData folder, with backups, import and export. No account.</p></div>
+        <div class="card"><h3>Updates itself</h3><p>New versions download in the background and install when you say so.</p></div>
+        <div class="card"><h3>Sounds and rumble</h3><p>Soft navigation sounds and controller rumble, both easy to turn off.</p></div>
+        <div class="card"><h3>Not installed? It knows</h3><p>Games whose files are missing get a tag, and it clears by itself when the drive is back.</p></div>
+      </div>
+    </section>
+
+    <section id="demo" class="demo" aria-labelledby="demo-title">
+      <div class="section-head">
+        <p class="kicker">Live demo</p>
+        <h2 id="demo-title">Try it right here.</h2>
+        <p>This is the real Owlet interface, built from the same code as the app, running in your browser with a demo library. Use your mouse, the arrow keys or a controller.</p>
+      </div>
+      <div class="demo-frame screen" id="demo-frame">
+        <img class="demo-poster" src="img/home-veloren.webp" alt="" width="1920" height="1080" loading="lazy">
+        <button class="btn btn-primary demo-start" id="demo-start" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+          Start the demo
+        </button>
+      </div>
+      <div class="demo-bar">
+        <p class="muted">Adding and launching games needs the Windows app. Best on a big screen.</p>
+        <button class="btn btn-small btn-raised" id="demo-full" type="button" hidden>Full screen</button>
+      </div>
+    </section>
+
+    <section id="download" class="download">
+      <svg class="download-owl"><use href="#owl"/></svg>
+      <h2>Get Owlet</h2>
+      <p class="lede">Free, for Windows 10 and 11 (64-bit).</p>
+      <a class="btn btn-primary js-download" href="https://github.com/harryarrouida/owlet/releases/latest">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+        Download for Windows
+      </a>
+      <p class="cta-meta js-release">Latest release on GitHub</p>
+      <p class="note">If Windows SmartScreen says it protected your PC, choose <b>More info</b>, then <b>Run anyway</b>. That shows up for new apps that aren't code-signed yet.</p>
+      <p class="links"><a href="https://github.com/harryarrouida/owlet/releases">All releases</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-brand"><svg class="brand-owl"><use href="#owl"/></svg> Owlet, a free games launcher for Windows.</p>
+    <p class="muted">The games in the screenshots and the demo are free and open source: Veloren, Shattered Pixel Dungeon, Battle for Wesnoth, Xonotic and 0 A.D. Their art comes from each project's own repository and is used under its licence. Owlet isn't affiliated with them.</p>
+    <details class="credits muted"><summary>Art credits</summary>
+      <ul>
+        <li>Veloren: <a href="https://gitlab.com/veloren/veloren">gitlab.com/veloren/veloren</a>, GPL-3.0</li>
+        <li>Shattered Pixel Dungeon: <a href="https://github.com/00-Evan/shattered-pixel-dungeon">github.com/00-Evan/shattered-pixel-dungeon</a>, GPL-3.0</li>
+        <li>Battle for Wesnoth: <a href="https://github.com/wesnoth/wesnoth">github.com/wesnoth/wesnoth</a>, GPL-2.0-or-later</li>
+        <li>Xonotic: <a href="https://gitlab.com/xonotic/xonotic-maps.pk3dir">gitlab.com/xonotic/xonotic-maps.pk3dir</a>, GPL-2.0-or-later</li>
+        <li>0 A.D.: <a href="https://github.com/0ad/0ad">github.com/0ad/0ad</a>, CC BY-SA 3.0</li>
+        <li>Fonts: Fredoka and Manrope, SIL Open Font License</li>
+      </ul>
+    </details>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
