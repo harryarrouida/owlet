@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="91 86 330 330"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e1932"/><stop offset="1" stop-color="#0d0b18"/></linearGradient>
+<linearGradient id="ow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9adff"/><stop offset="1" stop-color="#6d5ae6"/></linearGradient>
+<clipPath id="eL"><circle cx="204" cy="246" r="52"/></clipPath><clipPath id="eR"><circle cx="308" cy="246" r="52"/></clipPath></defs>
+<g class="owl">
+<path d="M140 170 L168 110 Q176 98 190 112 L222 146 Q256 136 290 146 L322 112 Q336 98 344 110 L372 170 Q400 230 392 300 Q380 404 256 412 Q132 404 120 300 Q112 230 140 170Z" fill="url(#ow)"/>
+<path d="M178 330 Q256 372 334 330 Q330 390 256 396 Q182 390 178 330Z" fill="#fff" fill-opacity=".14"/>
+<g clip-path="url(#eL)"><circle cx="204" cy="246" r="52" fill="#fff"/><g class="pupils"><circle cx="216" cy="236" r="24" fill="#16122a"/><circle cx="224" cy="228" r="8" fill="#fff"/></g></g>
+<g clip-path="url(#eR)"><circle cx="308" cy="246" r="52" fill="#fff"/><g class="pupils"><circle cx="320" cy="236" r="24" fill="#16122a"/><circle cx="328" cy="228" r="8" fill="#fff"/></g></g>
+<path d="M244 296 L268 296 L256 318Z" fill="#ffcf6b" stroke="#ffcf6b" stroke-width="6" stroke-linejoin="round"/>
+</g>
+</svg>
